@@ -13,7 +13,6 @@ If you port the code to a more recent environment, make sure to update all depen
 
 ## Training
 
-After generating the synthetic dataset, train the MCNet-DL super-resolution network with:
 
 ```
 python ./SCALMU/Main_SCALMU.py
