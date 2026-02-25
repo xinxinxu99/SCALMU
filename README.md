@@ -13,7 +13,14 @@ If you port the code to a more recent environment, make sure to update all depen
 
 ## Training
 
+This code expects as input a .mat file containing:
 
+X: HSI input, shape (Bh, Nh) e.g., (162, 304×304)
+Y: MSI input, shape (Bm, Nm) e.g., (12, 304×304) ​
+Optionally Z (SRI GT, (Bh, Nm)), R (SRF, Bm×Bh), P (PSF, Nm×Nh)
+
+
+By running the main script, the code will first generate synthetic training datasets, then train the SCALMU model:
 ```
 python ./SCALMU/Main_SCALMU.py
 ```
@@ -25,7 +32,6 @@ To evaluate a trained model on the synthetic or real hyperspectral data, run:
 ```.
 python ./SCALMU/Test.py
 ```
-
 
 
 If you use this code in your research, please cite:  
