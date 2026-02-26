@@ -15,8 +15,8 @@ If you port the code to a more recent environment, make sure to update all depen
 
 This code expects as input a .mat file containing:
 
-- X: HSI input, shape (Bh, Nh) e.g., (162, 304×304)
-- Y: MSI input, shape (Bm, Nm) e.g., (12, 304×304) ​
+- X: HSI input, shape (Bh, Nh) 
+- Y: MSI input, shape (Bm, Nm) ​
 - Optionally Z (SRI GT, (Bh, Nm)), R (SRF, Bm×Bh), P (PSF, Nm×Nh)
 
 
